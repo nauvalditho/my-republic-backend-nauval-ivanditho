@@ -5,10 +5,8 @@ How to fetch user data from an external API and display it in Java?
 
 ## Answer
 Call API endpoint
-
 ``
 https://jsonplaceholder.typicode.com/users/2
-
 ``
 
 Then display user information
